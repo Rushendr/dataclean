@@ -1,0 +1,28 @@
+{
+  "overview": "DataClean is a professional JSON formatter and data tool with a split-screen editor, real-time validation, beautify/minify/sort transformations, tree view, CSV export, and integrated ad banners.",
+  "features": [
+    "Split-screen JSON editor (raw input + formatted output)",
+    "Beautify with 2/4-space indent toggle",
+    "Minify and key sorting",
+    "Real-time validation with error toast",
+    "Smart paste (auto-extracts JSON)",
+    "JSON to CSV and Table view",
+    "Tree view with expand/collapse",
+    "Global search/filter highlighting",
+    "Copy to clipboard and download .json",
+    "File upload and drag-and-drop",
+    "Dark/Light mode with localStorage persistence",
+    "Top and bottom advertisement banners",
+    "Navigation links in navbar and footer",
+    "Sticky footer with copyright"
+  ],
+  "category": "productivity",
+  "tags": [
+    "json",
+    "formatter",
+    "developer-tools",
+    "data",
+    "productivity"
+  ],
+  "last_updated": "2026-05-08T06:06:05.478Z"
+}
